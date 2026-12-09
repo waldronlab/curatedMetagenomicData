@@ -31,5 +31,3 @@ jobs:
       id-token: write
     uses: waldronlab/.github/.github/workflows/claude-review.yml@devel
     secrets: inherit
-    with:
-      review_focus: "This is a Bioconductor package: check that exported functions are documented and that new code follows Bioconductor guidelines."
