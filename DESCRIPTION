@@ -1,7 +1,7 @@
 Package: curatedMetagenomicData
 Title: Curated Metagenomic Data of the Human Microbiome
-Version: 3.23.0
-Date: 2026-11-19
+Version: 3.23.1
+Date: 2026-12-24
 Description:
     The curatedMetagenomicData package provides standardized, curated human
     microbiome data for novel analyses. It includes gene families, marker
