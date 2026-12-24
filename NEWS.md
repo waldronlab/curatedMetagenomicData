@@ -1,3 +1,11 @@
+# curatedMetagenomicData 3.22.1
+
+## BUG FIXES AND MINOR IMPROVEMENTS
+
+* `mergeData()` keeps the rows of `relative_abundance` studies retrieved with
+`rownames = "NCBI"`, instead of returning an object with no rows (#359,
+@chenyangsu)
+
 # curatedMetagenomicData 3.22.0
 
 ## SIGNIFICANT USER-VISIBLE CHANGES
